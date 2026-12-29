@@ -6,9 +6,9 @@ This goes with our lesson. **[Open the group's report](https://github.com/Sungji
 
 ## Start
 
-1. **Make your own copy.** Choose [Use this template](https://github.com/SungjinChoi1128/boris-tips-applied/generate). You need a GitHub account.
-   - Pick **Private** if you want to keep your notes to yourself.
-   - You can fork instead, but a fork of a public repo is always public.
+1. **Make your own copy.** You need a GitHub account. At the top of this page, choose **Use this template**. If you do not see that button, choose **Fork**.
+   - A copy made from the template can be **Private**, if you want to keep your notes to yourself.
+   - A fork is always public.
 2. **Pick one project** you worked on this month. It can be code, a website or a folder of notes. It stays where it is: only your answers go here.
 3. **Fill in [CHECKLIST.md](CHECKLIST.md)** as things are today, before you change anything. [EXAMPLE.md](EXAMPLE.md) shows a finished one.
 4. **Apply one tip.** If you are not sure which, start with tip 4, “Let Claude check its own work”.
